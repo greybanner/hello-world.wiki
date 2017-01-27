@@ -1,0 +1,2 @@
+I am giving GIT a go and trying to gain a better understanding of how computer languages and coding works. It is incredibly interesting and I am curious about how everything works. Where does the magic happen? Translating 0's and 1's into fantastic worlds, interactive programs, information supply and diagnostic demands, dark cogs in a technological underground, entrances to the unknown... What comes next?  
+
